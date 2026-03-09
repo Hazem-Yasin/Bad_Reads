@@ -1,0 +1,6 @@
+@BadReads.API_HostAddress = http://localhost:5002
+
+GET {{BadReads.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
